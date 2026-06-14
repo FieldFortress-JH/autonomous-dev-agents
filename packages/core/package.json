@@ -33,6 +33,6 @@
   "author": "Rathi Industries",
   "license": "AGPL-3.0",
   "devDependencies": {
-    "vitest": "^3.2.1"
+    "vitest": "^4.1.8"
   }
 }
